@@ -1,0 +1,39 @@
+DeveloperPortfolio Capstone — Copy-Paste Commands & File Codes
+
+Student Name: Kunal Singh Thakur
+
+Roll Number: 2601010003
+
+Institution & Program: K.R. Mangalam University, B.Tech. CSE (Batch 2026–2030)
+
+GitHub Profile: https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Uw6x6xyUjshe
+
+Repository URL: https://www.google.com/url?sa=E&source=gmail&q=https://github.com/Uw6x6xyUjshe/DeveloperPortfolio
+
+GitHub Pages URL: https://www.google.com/url?sa=E&source=gmail&q=https://Uw6x6xyUjshe.github.io/DeveloperPortfolio
+
+LinkedIn Profile: https://www.google.com/url?sa=E&source=gmail&q=https://www.linkedin.com/in/kunalthakur-7a0301397/
+
+Contact Email (Google): kth95807@gmail.com
+
+Note for Question 1: Replace the four [REPLACE_WITH_...] placeholders in Linux/system_profile.md with the exact outputs printed by your Linux terminal.
+
+Step 0 — Create & Clone the Repository (Commits 1 & 2)
+
+Go to https://github.com/new, name the repository DeveloperPortfolio, set it to Public, check Add a README file, and click Create repository.
+
+Open your Linux terminal and run:
+
+cd ~
+git clone https://github.com/Uw6x6xyUjshe/DeveloperPortfolio.git
+cd DeveloperPortfolio
+mkdir -p Linux ShellScripts API Portfolio Screenshots
+
+
+
+cat << 'EOF' > .gitignore
+__pycache__/
+*.pyc
+.env
+.DS_Store
+EOF
